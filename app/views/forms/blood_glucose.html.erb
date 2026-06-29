@@ -1,0 +1,215 @@
+<style>
+  *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+  }
+
+  body{
+      padding:20px;
+      background:white;
+  }
+
+  .container{
+      width:90%;
+      max-width:1000px;
+      background:white;
+      margin:auto;
+      padding:20px;
+      border:1px solid black;
+  }
+
+  .page{
+      margin-top:30px;
+  }
+
+  .header{
+      display:flex;
+      justify-content:center;
+      margin-bottom:20px;
+  }
+
+  .title h20{
+      font-size:32px;
+      font-weight:bold;
+  }
+
+  .info-table,
+  .glucose-table{
+      width:100%;
+      border-collapse:collapse;
+  }
+
+  .info-table td{
+      border:1px solid black;
+      height:42px;
+      padding:8px;
+  }
+
+  .glucose-table th,
+  .glucose-table td{
+      border:1px solid black;
+  }
+
+  .glucose-table th{
+      height:90px;
+      text-align:left;
+      vertical-align:top;
+      padding:8px;
+  }
+
+  .glucose-table td{
+      height:42px;
+  }
+
+  .info-input{
+      border:none;
+      outline:none;
+      width:220px;
+  }
+
+  .footer{ 
+      position:relative;
+      margin-top:15px;
+      height:30px;
+  }
+
+  .page-number{
+      position:absolute;
+      left:50%;
+      transform:translateX(-50%);
+      font-weight:bold;
+  }
+
+  .form-code{
+      position:absolute;
+      right:0;
+      font-weight:bold;
+  }
+</style>
+<div class="container">
+  <div class="header">
+    <div class="title">
+      <h2>Blood Glucose Table</h2>
+    </div>
+  </div>
+  <table class="info-table">
+    <tr>
+      <td>
+        <strong>Name:</strong>
+        <input type="text" class="info-input">
+      </td>
+      <td>
+        <strong>Age / Sex:</strong>
+        <input type="text" class="info-input">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <st-+rong>PID:</strong>
+        <input type="text" class="info-input">
+      </td>
+      <td>
+        <strong>IP ID:</strong>
+        <input type="text" class="info-input">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>Consultant:</strong>
+        <input type="text" class="info-input">
+      </td>
+      <td>
+        <strong>DOA:</strong>
+        <input type="text" class="info-input">
+      </td>
+    </tr>
+  </table>
+  <table class="glucose-table">
+    <thead>
+      <tr>
+        <th>Date & Time</th>
+        <th>Blood Sugar</th>
+        <th>Informed to</th>
+        <th>Medication</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% 17.times do %>
+        <tr>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+  <div class="footer">
+    <span class="page-number">1 of 2</span>
+    <span class="form-code">HJ/NURSING/F03/00/OCT'18</span>
+  </div>
+  <div class="page">
+    <table class="info-table">
+      <tr>
+        <td>
+          <strong>Name:</strong>
+          <input type="text" class="info-input">
+        </td>
+        <td>
+          <strong>Age / Sex:</strong>
+          <input type="text" class="info-input">
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <strong>PID:</strong>
+          <input type="text" class="info-input">
+        </td>
+        <td>
+          <strong>IP ID:</strong>
+          <input type="text" class="info-input">
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <strong>Consultant:</strong>
+          <input type="text" class="info-input">
+        </td>
+        <td>
+          <strong>DOA:</strong>
+          <input type="text" class="info-input">
+        </td>
+      </tr>
+    </table>
+    <table class="glucose-table">
+      <thead>
+        <tr>
+          <th>Date & Time</th>
+          <th>Blood Sugar</th>
+          <th>Informed to</th>
+          <th>Medication</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% 17.times do %>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        <% end %>
+      </tbody>
+    </table>
+    <div class="footer">
+      <span class="page-number">2 of 2</span>
+      <span class="form-code">HJ/NURSING/F03/00/OCT'18</span>
+    </div>
+  </div>
+</div>
